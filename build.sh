@@ -5,9 +5,9 @@ cd "$(dirname "$0")"
 
 # ── Environment ─────────────────────────────────────────────────────────
 export JAVA_HOME=${JAVA_HOME:-/usr/lib/jvm/java-21-openjdk-amd64}
-export ANDROID_HOME=${ANDROID_HOME:-/home/fred/android-sdk}
-ADB=${ADB:-/mnt/d/platform-tools-win/platform-tools/adb.exe}
-ASSETS_DIR=${ASSETS_DIR:-../assets}
+export ANDROID_HOME=${ANDROID_HOME:-$HOME/android-sdk}
+ADB=${ADB:-adb}
+ASSETS_DIR=${ASSETS_DIR:-./assets}
 
 echo "=== Supertonic TTS Android Build ==="
 echo "JAVA_HOME=$JAVA_HOME"

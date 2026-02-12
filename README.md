@@ -39,11 +39,11 @@ export ANDROID_HOME=/path/to/android-sdk
 adb install app/build/outputs/apk/debug/app-debug.apk
 
 # Download models (~260MB)
-huggingface-cli download Supertone/supertonic-2 --local-dir ../assets
+huggingface-cli download Supertone/supertonic-2 --local-dir ./assets
 
 # Push models to device
-adb push ../assets/onnx          /sdcard/Android/data/com.supertonic.tts/files/onnx
-adb push ../assets/voice_styles  /sdcard/Android/data/com.supertonic.tts/files/voice_styles
+adb push ./assets/onnx          /sdcard/Android/data/com.supertonic.tts/files/onnx
+adb push ./assets/voice_styles  /sdcard/Android/data/com.supertonic.tts/files/voice_styles
 
 # Launch
 adb shell am start -n com.supertonic.tts/.MainActivity
