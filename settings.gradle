@@ -1,0 +1,2 @@
+rootProject.name = 'SupertonicTTS'
+include ':app'
